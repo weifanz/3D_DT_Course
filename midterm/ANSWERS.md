@@ -68,15 +68,14 @@ Users should be able to select individual buildings (or areas), inspect its char
 
 **How will you measure these outcomes?**
 
-Define a few SMART indicators. Each indicator must be Specific, Measurable, Achievable, Realistic and Timely.
-
 | Indicator name | Description | Unit of measurement | Frequency |
 | --- | --- | --- | --- |
-| _Estimated annual heating demand_ | _ | _kWh/yr_ | _Pending, based on data update frequency._ |
-| _Heating demand intensity_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Potential heating-demand reduction_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _Estimated annual heating demand_ | _Estimate annual heating demand for each building within the study area using a baseline year._ | _kWh/yr_ | _Pending, based on data update frequency. Weekly preffered._ |
+| _Heating demand intensity_ | _Some houses reserve heat and keep warm easily, while others do not. It is more accurate to determine heating demand per unit rather than just total._ | _kWh/m²/yr_ | _Pending, based on data update frequency. Weekly preffered._ |
+| _Potential heating-demand reduction_ | _Calculate the difference in energy consumption between the baseline and upgrade scenario._ | _Your answer here._ | _For each upgrade senario._ |
+| _Estimated energy consumption_                                     | _Estimate electricity, fuel, etc. used before and after a heating-system upgrade, accounting for seasonal efficiency._                    | _kWh/yr, by energy source_                    | _Weekly preffered, at least montly_                    |
+| _Estimated Annual Cost_                                     | _Estimated electricity or gas or propane consumption × corresponding unit price, plus relevant fixed charges. Note that energy cost can vary, and heating days can vary. _                    | Euros/yr                    | Should update montly for energy price                    |
 
-Add as many indicators as you need.
 
 ## 2. Collection and Interactions
 
