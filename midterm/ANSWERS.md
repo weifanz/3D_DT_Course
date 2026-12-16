@@ -1,63 +1,70 @@
 # Midterm Assignment – Answer Sheet
 
-**Student name:** _your name_
-**Date:** _submission date_
+**Student name:** Flora (Weifan) Zhou
+**Date:** 12/16/2026
 
-## Preparation: existing Digital Twins
+## Introduction
+I had an internship in summer 2026 at a HVAC (Heating, Ventilation and Air Conditioning) company in the United States. Engineers at this company mentioned that designing and selling HVAC systems were not just related to performances of heating or cooling devices themselves, but also a state's or a country's energy law, energy structure, energy costs, building types (some are too old), rebates, etc. This experience triggered my curiousity about urban digital twins regarding HVAC systems, since they can help estimate energy and equipment demands, which can help a sales or engineering team.
 
-### Example 1: _name of the Digital Twin_
+## Preparation: existing Digital Twins - related Cases
 
-**Link for access:** _URL_
+### Example 1: ResStock
+Strictly speaking, ResStock is an interactive energy-modelling framework with viewing functions, rather than a digital twin of individual real buildings. However, ResStock is huge and complete, covering the whole United States.
 
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
-
-### Example 2: _name of the Digital Twin_
-
-**Link for access:** _URL_
+**Link for access:** [ResStock](https://resstock.nlr.gov/)
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+| What is the goal of this Project? |To gather energy and policy related information from different states together, understand hosehold and statewise energy usage, and see how changes to buildings or equipment could save energy and money.|
+| What questions can it answer? |What is the percentage of different HVAC system types under each energy source? What is the energy consumption and intensity? What is the percentage of each type of energy usage in each state at a certain timeframe?|
+| What is positive? |It is specifically for HVAC systems with long term statistics. Also, I can see historical data in AWS.|
+| What would you have done differently? |I would make it smaller scale, but with building levels rather than having only aggregated results, since building age matters. Meanwhile I would possibly include potential upgrades.|
+| Who are the target audience and stakeholders? |Local governments, energy companies, researchers, HVAC companies and urban planners. Homeowners can also look at it, but not easy to read with direct conclusion.|
+| How are outcomes measured? |By comparing estimated energy use and costs before and after equippment upgrade. Actual energy bills would be needed for comparing.|
+
+### Example 2: Helsinki Energy and Climate Atlas
+This is a real digital twin, with energy prediction. There is one part that specifically interests me: Heating demand prediction based on 3D city models.
+
+**Link for access:** [Heating demand prediction based on 3D city models](https://kartta.hel.fi/3d/heating/Apps/Helsinki/view.html)
+
+| Question | Answer |
+| --- | --- |
+| What is the goal of the Digital Twin? |To connect Helsinki’s 3D buildings with energy information, visualize house and energy information, and predict energy demand.|
+| What questions can it answer? |What's the building information including age and type? What is the heating demand? What is the heating saving potential? What is the CO2 emission|
+| What is positive? |It is specific for each building,and it gives prediction of heating needs based on existing information.|
+| What would you have done differently? |I would focus on Enschede. Meanwhile, since dates are missing, I would add that to my project.|
+| Who are the target audience and stakeholders? |Planners, building owners, housing companies, energy companies & experts, and researchers. Residents are also stakeholders, because in case renovation happens, their homes and energy costs matter.|
+| How are outcomes measured? |By comparing assumption with real energy and heating equippment usage. For energy saving, actual energy save should be checked later on.|
 
 ## 1. Decision Making
 
 ### 1.1 Your study case
 
-**Study case:** _Your answer here._
+**Study case:** A neighbourhood-scale digital twin for assessing building heating demand in Enschede.
+
+Note: I plan to use Twin_Twekkelerveld as one of the sources, because I've have already worked on that during the practical exercises. The final study boundary will depend on data coverage. Note that air conditionings are not popular in Western Europe until recently, and thus I will just focus on heating.
 
 **What is your Digital Twin goal?**
-
-_Your answer here._
+The goal is to help project viewers understand energy needs, estimat heating demand and identify buildings, and determine potential upgrades of heating infrustructures. It will gathering different information including house age, energy burden, energy source percentage, costs, etc.
 
 **What questions can your Digital Twin answer?**
-
-- _Your answer here._
+- Which buildings may have the highest estimated heating demand?
+- How does estimated demand vary between different building ages, areas, and zones?
+- How would equippment upgrade affect heating demand?
+- Whether high-demand building areas are close to heating pipes?
 
 **Who are your target audience and stakeholders?**
 
-Add one row for each stakeholder.
-
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
 | --- | --- | --- | --- | --- | --- |
-| _Name_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Level and short reason_ | _Level and short reason_ |
+| HVAC engineers |Experts who design and testing HVAC equippments|Determine which type of HVAC unit is the most needed and suitable in an area.|Building types, ages, energy burden, noise, room energy preserving efficiency|Medium: they know a lot about air pressure (elevation), elevation because that is related to boiling temperature of refrigerants, but they know less about each specific area| High: understand heating systems and engineering constraints |
+| Sales Teams               | Those who investigate customer needs of HVAC units                                              | Predicting heating unit needs can help them determine how much advertisements they should put in a region.                                                                            | Building types, building ages, resident groups, energy costs /  taxes/ rebates                                                                            | Low-Medium: they are familiar with different regions having different needs; they use maps but do not often do quantitative analysis                                                                                                                                                                             | Medium–High: understand products, but not that familiar with urban planning or engineering                                                             |
+| Building / Land Owners                          | Those who live in the house, work in the industrial area, or those who own a business place                                                                                                | Save money in a long run by purchasing new heating eqippments.                                                                                                                                                                         | Energy cost, house age (old houses may not install certain types), taxes/rebates                                                                                                                                                          | Low-Medium: they require summary or direct conclusion for pre-existing data, or simpler prediction that are straightforward.                                                                                                                                                                                                                                                                                                                  | Low-Medium: they are more price sensitive; bills are more understandable than technical questions.                                                                                                                                                       |
+| City Planner/ Municipality                                                | Staff planning for the neighborhood and infrustructure upgrade on street                                                                                                                                                                                           | Identifying areas that can help energy saving to prevent energy shortage.                                                                                                                                                                                                                                       | Building cluster, house types, heating networks, energy burden / needs / price.                                                                                                                                                                                                                                          | High: they often work with spatial information.                                                                                                                                                                                                                                                                                                                                                                                                                                              | High: they work a lot with energy related topics.                                                                                                                                                                                                                                                         |
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
-_Note_: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
-
-_Your answer here._
+Users should be able to select individual buildings (or areas), inspect its characteristics (such as age or energy cost), compare different objects selected, and see the estimated heating demand under different senarios. The expected output is a digital map with estimated annual heating demand, demand intensity, distances to heating pipes, and estimated energy saving improvements after certain upgrades. 
 
 **How will you measure these outcomes?**
 
@@ -65,9 +72,9 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 
 | Indicator name | Description | Unit of measurement | Frequency |
 | --- | --- | --- | --- |
-| _Example: Shaded sidewalks_ | _Sidewalk in shade at 15:00, measured with a 3D GIS shadow analysis._ | _% of sidewalk length_ | _Monthly_ |
-| _Indicator 1_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Indicator 2_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _Estimated annual heating demand_ | _ | _kWh/yr_ | _Pending, based on data update frequency._ |
+| _Heating demand intensity_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _Potential heating-demand reduction_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
 
 Add as many indicators as you need.
 
