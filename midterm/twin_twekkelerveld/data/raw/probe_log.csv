@@ -1,0 +1,6 @@
+source,url,status,note,probed
+cbs_buurten_2024,https://api.pdok.nl/cbs/wijken-en-buurten-2024/ogc/v1/collections/buurten/items?buurtcode=BU01530301&f=json,200,application/geo+json,2026-12-15
+bag_wfs,https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities,200,text/xml; charset=UTF-8,2026-12-15
+bag3d_wfs,https://data.3dbag.nl/api/BAG3D/wfs?service=WFS&request=GetCapabilities,200,application/xml,2026-12-15
+ahn_wcs,https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0?service=WCS&version=2.0.1&request=GetCapabilities,200,text/xml; charset=UTF-8,2026-12-15
+overpass_osm,https://overpass-api.de/api/status,502,text/plain,2026-12-15
